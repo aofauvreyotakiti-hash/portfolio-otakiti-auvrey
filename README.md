@@ -30,7 +30,8 @@ Portfolio professionnel en français, réalisé avec PHP 8, HTML, CSS et JavaScr
 │   ├── js/main.js
 │   └── images/
 │       ├── network-notes.svg
-│       └── portrait-placeholder.svg
+│       ├── portrait-otakiti.jpg
+│       └── portrait-otakiti-alt.jpg
 ├── data/
 │   ├── .htaccess
 │   └── projects.php

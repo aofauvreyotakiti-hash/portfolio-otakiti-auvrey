@@ -10,7 +10,7 @@ $currentPage = $currentPage ?? '';
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#080b12">
-    <meta name="description" content="<?= e($metaDescription ?? 'Portfolio professionnel d’Otakiti Auvrey, étudiante en informatique à Abomey-Calavi, Bénin.') ?>">
+    <meta name="description" content="<?= e($metaDescription ?? 'Portfolio professionnel d’Otakiti Auvrey, étudiant en informatique à Abomey-Calavi, Bénin.') ?>">
     <title><?= e($pageTitle) ?> — <?= e(SITE_NAME) ?></title>
     <link rel="stylesheet" href="assets/css/styles.css">
     <script src="assets/js/main.js" defer></script>

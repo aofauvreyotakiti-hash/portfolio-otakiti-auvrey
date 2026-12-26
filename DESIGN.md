@@ -176,6 +176,6 @@ Les formes restent presque carrées : les boutons et cadres n’ont pas de rayon
 - **Do** label missing portfolio details as “À compléter”.
 
 ### Don't:
-- **Don't** invent projects, qualifications, experience, contacts, or portrait photography.
+- **Don't** invent projects, qualifications, experience, or contact details; use only portraits supplied by Otakiti.
 - **Don't** turn the track index into a generic, nested-card grid.
 - **Don't** add shadows, rounded-pill controls, or decorative album artwork that conflicts with the implemented direction.

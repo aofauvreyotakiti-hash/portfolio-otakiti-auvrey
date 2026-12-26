@@ -5,7 +5,7 @@ require __DIR__ . '/includes/bootstrap.php';
 
 $pageTitle = 'À propos';
 $currentPage = 'about';
-$metaDescription = 'Présentation d’Otakiti Auvrey, étudiante en informatique à Abomey-Calavi, au Bénin.';
+$metaDescription = 'Présentation d’Otakiti Auvrey, étudiant en informatique à Abomey-Calavi, au Bénin.';
 require __DIR__ . '/includes/header.php';
 ?>
 <header class="page-intro">
@@ -17,7 +17,7 @@ require __DIR__ . '/includes/header.php';
     <div>
         <h2 class="content-heading" id="about-story-title">Mon parcours, en quelques mots</h2>
         <div class="prose">
-            <p>Je m’appelle <strong>Otakiti Auvrey</strong>. Je suis étudiante en informatique, avec un intérêt particulier pour les systèmes embarqués, l’Internet des objets (IoT), les réseaux et la sécurité.</p>
+            <p>Je m’appelle <strong>Otakiti Auvrey</strong>. Je suis étudiant en informatique, avec un intérêt particulier pour les systèmes embarqués, l’Internet des objets (IoT), les réseaux et la sécurité.</p>
             <p>Je vis à Abomey-Calavi, au Bénin, et je souhaite trouver un stage ainsi que des occasions de collaboration.</p>
             <p>La musique fait aussi partie de mes centres d’intérêt.</p>
         </div>
@@ -44,8 +44,8 @@ require __DIR__ . '/includes/header.php';
         </dl>
     </div>
     <figure class="about-portrait">
-        <img src="assets/images/portrait-placeholder.svg" width="620" height="720" alt="Emplacement réservé au portrait d’Otakiti Auvrey" loading="lazy">
-        <figcaption>Photo à compléter avec un portrait fourni par Otakiti.</figcaption>
+        <img src="assets/images/portrait-otakiti-alt.jpg" width="768" height="1024" alt="Otakiti Auvrey assis dans un espace de travail informatique" loading="lazy" decoding="async">
+        <figcaption>Systèmes embarqués · IoT · réseaux · sécurité</figcaption>
     </figure>
 </section>
 <?php require __DIR__ . '/includes/footer.php'; ?>

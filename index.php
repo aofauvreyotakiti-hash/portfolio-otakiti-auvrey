@@ -5,7 +5,7 @@ require __DIR__ . '/includes/bootstrap.php';
 
 $pageTitle = 'Accueil';
 $currentPage = 'home';
-$metaDescription = 'Découvrez le profil, les domaines d’étude et le parcours d’Otakiti Auvrey, étudiante en informatique à Abomey-Calavi.';
+$metaDescription = 'Découvrez le profil, les domaines d’étude et le parcours d’Otakiti Auvrey, étudiant en informatique à Abomey-Calavi.';
 require __DIR__ . '/includes/header.php';
 ?>
 <section class="cover" aria-labelledby="home-title">
@@ -21,11 +21,11 @@ require __DIR__ . '/includes/header.php';
         </div>
         <figure class="cover-art">
             <div class="cover-art__frame">
-                <img src="assets/images/portrait-placeholder.svg" width="620" height="720" alt="Emplacement réservé au portrait d’Otakiti Auvrey">
+                <img src="assets/images/portrait-otakiti.jpg" width="768" height="1024" alt="Otakiti Auvrey en costume dans un atelier informatique" decoding="async" fetchpriority="high">
             </div>
             <figcaption class="cover-art__caption">
-                <span>Notes personnelles</span>
-                <span>Abomey-Calavi</span>
+                <span>Otakiti Auvrey</span>
+                <span>Systèmes · IoT · réseaux</span>
             </figcaption>
         </figure>
     </div>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T23:40:43+01:00",
+  "generatedAt": "2026-12-27T00:01:25+01:00",
   "title": "Design System: Otakiti Auvrey",
   "extensions": {
     "colorMeta": {
@@ -232,11 +232,11 @@
       "css": ".ds-field { display: grid; gap: 0.45rem; color: var(--ivory); font: 600 0.95rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; } .ds-field input { width: 100%; min-height: 3.25rem; padding: 0.8rem 0.9rem; border: 1px solid rgba(240, 236, 226, 0.4); border-radius: 2px; background: var(--ink-note); color: var(--ivory); font: 400 1rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; } .ds-field input::placeholder { color: #c3beaf; opacity: 1; } .ds-field input:focus { border-color: var(--gold-light); outline: 3px solid var(--gold-light); outline-offset: 4px; }"
     },
     {
-      "name": "Cover Placeholder",
+      "name": "Portrait Frame",
       "kind": "custom",
       "refersTo": "cover-art",
-      "description": "Framed portrait placeholder, clearly marked until the real photo is provided.",
-      "html": "<figure class=\"ds-cover\"><div class=\"ds-cover__frame\"><span>Portrait à ajouter</span></div><figcaption><span>Notes personnelles</span><span>Abomey-Calavi</span></figcaption></figure>",
+      "description": "Framed portrait presented with an editorial caption.",
+      "html": "<figure class=\"ds-cover\"><div class=\"ds-cover__frame\" role=\"img\" aria-label=\"Portrait professionnel\">Otakiti Auvrey</div><figcaption><span>Otakiti Auvrey</span><span>Systèmes · IoT · réseaux</span></figcaption></figure>",
       "css": ".ds-cover { margin: 0; padding: 1.25rem; border: 1px solid var(--line-gold); background: var(--ink-soft); color: var(--ivory); } .ds-cover__frame { display: grid; min-height: 24rem; place-items: center; border: 1px solid var(--line); color: var(--ivory-muted); font: 600 0.72rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; } .ds-cover figcaption { display: flex; padding-top: 1rem; justify-content: space-between; gap: 1rem; color: var(--gold-light); font: 400 0.75rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; }"
     }
   ],
@@ -257,7 +257,7 @@
       "Do label missing portfolio details as “À compléter”."
     ],
     "donts": [
-      "Don't invent projects, qualifications, experience, contacts, or portrait photography.",
+      "Don't invent projects, qualifications, experience, or contact details; use only portraits supplied by Otakiti.",
       "Don't turn the track index into a generic, nested-card grid.",
       "Don't add shadows, rounded-pill controls, or decorative album artwork that conflicts with the implemented direction."
     ]
