@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration de réseau</title>
+  <desc id="desc">Tracés abstraits reliant des points, une évocation graphique des systèmes connectés.</desc>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <path d="M0 0v8" stroke="#c6a45b" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="#111a27"/>
+  <path d="M0 0h900v620H0z" fill="url(#hatch)"/>
+  <g fill="none" stroke="#c6a45b" stroke-opacity=".75" stroke-width="1.5">
+    <path d="M50 124h160l58 58h124l70-70h120l60 60h150"/>
+    <path d="M70 440h148l54-54h130l82 82h128l66-66h150"/>
+    <path d="M235 0v104l52 52v156l-52 52v166l55 55v35"/>
+    <path d="M690 0v116l-62 62v140l62 62v154l-60 60v26"/>
+    <path d="M446 0v82l-50 50v104l50 50v148l-50 50v136"/>
+  </g>
+  <g fill="#111a27" stroke="#c6a45b" stroke-width="2">
+    <circle cx="210" cy="124" r="6"/><circle cx="392" cy="182" r="6"/>
+    <circle cx="582" cy="112" r="6"/><circle cx="752" cy="172" r="6"/>
+    <circle cx="218" cy="440" r="6"/><circle cx="402" cy="386" r="6"/>
+    <circle cx="612" cy="468" r="6"/><circle cx="744" cy="402" r="6"/>
+    <circle cx="287" cy="312" r="6"/><circle cx="628" cy="318" r="6"/>
+    <circle cx="446" cy="286" r="7"/>
+  </g>
+  <g fill="#f0ece2" fill-opacity=".62" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">
+    <text x="60" y="100">SYSTÈMES</text>
+    <text x="690" y="145">RÉSEAUX</text>
+    <text x="72" y="476">OBJETS</text>
+    <text x="680" y="440">CONNEXIONS</text>
+  </g>
+</svg>

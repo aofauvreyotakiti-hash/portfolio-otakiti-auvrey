@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 720" role="img" aria-labelledby="title desc">
+  <title id="title">Emplacement réservé au portrait</title>
+  <desc id="desc">Cadre éditorial temporaire à remplacer par une photo d’Otakiti Auvrey.</desc>
+  <rect width="620" height="720" fill="#111a27"/>
+  <path d="M52 66h516M52 654h516" fill="none" stroke="#c6a45b" stroke-opacity=".55" stroke-width="1"/>
+  <path d="M90 610V110h440v500" fill="none" stroke="#f0ece2" stroke-opacity=".23" stroke-width="1"/>
+  <circle cx="310" cy="310" r="106" fill="none" stroke="#c6a45b" stroke-opacity=".72" stroke-width="1.5"/>
+  <path d="M145 556c24-100 79-150 165-150s141 50 165 150" fill="none" stroke="#c6a45b" stroke-opacity=".72" stroke-width="1.5"/>
+  <path d="M310 178v264M178 310h264" fill="none" stroke="#f0ece2" stroke-opacity=".14" stroke-width="1"/>
+  <circle cx="310" cy="310" r="4" fill="#c6a45b"/>
+  <text x="310" y="610" fill="#f0ece2" fill-opacity=".82" font-family="Arial, sans-serif" font-size="13" letter-spacing="3" text-anchor="middle">PORTRAIT À AJOUTER</text>
+</svg>

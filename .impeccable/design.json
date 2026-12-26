@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T23:40:43+01:00",
+  "title": "Design System: Otakiti Auvrey",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Encre de fond",
+        "canonical": "#080b12",
+        "tonalRamp": [
+          "oklch(15% 0.00481744 265.802)",
+          "oklch(25% 0.00802907 265.802)",
+          "oklch(35% 0.0112407 265.802)",
+          "oklch(45% 0.0144523 265.802)",
+          "oklch(55% 0.0160581 265.802)",
+          "oklch(65% 0.0160581 265.802)",
+          "oklch(75% 0.0160581 265.802)",
+          "oklch(95% 0.00401454 265.802)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Encre douce",
+        "canonical": "#111a27",
+        "tonalRamp": [
+          "oklch(15% 0.00870818 257.527)",
+          "oklch(25% 0.0145136 257.527)",
+          "oklch(35% 0.0203191 257.527)",
+          "oklch(45% 0.0261245 257.527)",
+          "oklch(55% 0.0290273 257.527)",
+          "oklch(65% 0.0290273 257.527)",
+          "oklch(75% 0.0290273 257.527)",
+          "oklch(95% 0.00725682 257.527)"
+        ]
+      },
+      "ink-note": {
+        "role": "neutral",
+        "displayName": "Encre de note",
+        "canonical": "#182130",
+        "tonalRamp": [
+          "oklch(15% 0.00947854 260.4)",
+          "oklch(25% 0.0157976 260.4)",
+          "oklch(35% 0.0221166 260.4)",
+          "oklch(45% 0.0284356 260.4)",
+          "oklch(55% 0.0315951 260.4)",
+          "oklch(65% 0.0315951 260.4)",
+          "oklch(75% 0.0315951 260.4)",
+          "oklch(95% 0.00789879 260.4)"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "Or mat",
+        "canonical": "#c6a45b",
+        "tonalRamp": [
+          "oklch(15% 0.0301109 84.9186)",
+          "oklch(25% 0.0501849 84.9186)",
+          "oklch(35% 0.0702588 84.9186)",
+          "oklch(45% 0.0903327 84.9186)",
+          "oklch(55% 0.10037 84.9186)",
+          "oklch(65% 0.10037 84.9186)",
+          "oklch(75% 0.10037 84.9186)",
+          "oklch(95% 0.0250924 84.9186)"
+        ]
+      },
+      "gold-light": {
+        "role": "primary",
+        "displayName": "Or clair",
+        "canonical": "#dfc37f",
+        "tonalRamp": [
+          "oklch(15% 0.0276845 87.9697)",
+          "oklch(25% 0.0461409 87.9697)",
+          "oklch(35% 0.0645972 87.9697)",
+          "oklch(45% 0.0830536 87.9697)",
+          "oklch(55% 0.0922817 87.9697)",
+          "oklch(65% 0.0922817 87.9697)",
+          "oklch(75% 0.0922817 87.9697)",
+          "oklch(95% 0.0230704 87.9697)"
+        ]
+      },
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ivoire chaud",
+        "canonical": "#f0ece2",
+        "tonalRamp": [
+          "oklch(15% 0.00419824 88.6855)",
+          "oklch(25% 0.00699707 88.6855)",
+          "oklch(35% 0.0097959 88.6855)",
+          "oklch(45% 0.0125947 88.6855)",
+          "oklch(55% 0.0139941 88.6855)",
+          "oklch(65% 0.0139941 88.6855)",
+          "oklch(75% 0.0139941 88.6855)",
+          "oklch(95% 0.00349853 88.6855)"
+        ]
+      },
+      "ivory-muted": {
+        "role": "neutral",
+        "displayName": "Ivoire assourdi",
+        "canonical": "#c8c3b8",
+        "tonalRamp": [
+          "oklch(15% 0.00484463 86.4354)",
+          "oklch(25% 0.00807438 86.4354)",
+          "oklch(35% 0.0113041 86.4354)",
+          "oklch(45% 0.0145339 86.4354)",
+          "oklch(55% 0.0161488 86.4354)",
+          "oklch(65% 0.0161488 86.4354)",
+          "oklch(75% 0.0161488 86.4354)",
+          "oklch(95% 0.00403719 86.4354)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Filet ivoire",
+        "canonical": "rgba(240, 236, 226, 0.2)",
+        "tonalRamp": [
+          "rgba(240, 236, 226, 0.05)",
+          "rgba(240, 236, 226, 0.08)",
+          "rgba(240, 236, 226, 0.12)",
+          "rgba(240, 236, 226, 0.16)",
+          "rgba(240, 236, 226, 0.2)",
+          "rgba(240, 236, 226, 0.28)",
+          "rgba(240, 236, 226, 0.38)",
+          "rgba(240, 236, 226, 0.55)"
+        ]
+      },
+      "line-gold": {
+        "role": "neutral",
+        "displayName": "Filet doré",
+        "canonical": "rgba(198, 164, 91, 0.55)",
+        "tonalRamp": [
+          "rgba(198, 164, 91, 0.05)",
+          "rgba(198, 164, 91, 0.08)",
+          "rgba(198, 164, 91, 0.12)",
+          "rgba(198, 164, 91, 0.16)",
+          "rgba(198, 164, 91, 0.2)",
+          "rgba(198, 164, 91, 0.28)",
+          "rgba(198, 164, 91, 0.38)",
+          "rgba(198, 164, 91, 0.55)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial Display",
+        "purpose": "Names and first-level editorial headlines."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Section and page introductions."
+      },
+      "body": {
+        "displayName": "Reading Text",
+        "purpose": "Paragraphs, project details, and form content."
+      },
+      "label": {
+        "displayName": "Navigation Label",
+        "purpose": "Navigation, metadata, and compact labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "quiet-state",
+        "value": "180ms ease",
+        "purpose": "Color, border, and navigation state changes."
+      },
+      {
+        "name": "editorial-reveal",
+        "value": "650ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Progressive entry of content as it becomes visible."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "small-screen",
+        "value": "480px"
+      },
+      {
+        "name": "tablet",
+        "value": "768px"
+      },
+      {
+        "name": "desktop",
+        "value": "1024px"
+      },
+      {
+        "name": "wide-display",
+        "value": "1920px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action for entering projects or contact.",
+      "html": "<a class=\"ds-button-primary\" href=\"#\">Voir mes projets</a>",
+      "css": ".ds-button-primary { display: inline-flex; min-height: 3.25rem; padding: 0.8rem 1.3rem; align-items: center; justify-content: center; border: 1px solid var(--gold); background: var(--gold); color: var(--ink); font: 600 0.95rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; text-decoration: none; transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease; } .ds-button-primary:hover { border-color: var(--gold-light); background: var(--gold-light); } .ds-button-primary:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 4px; } .ds-button-primary:active { background: var(--gold); }"
+    },
+    {
+      "name": "Secondary CTA",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quiet alternative action beside the primary CTA.",
+      "html": "<a class=\"ds-button-secondary\" href=\"#\">Me contacter</a>",
+      "css": ".ds-button-secondary { display: inline-flex; min-height: 3.25rem; padding: 0.8rem 1.3rem; align-items: center; justify-content: center; border: 1px solid var(--gold); background: transparent; color: var(--ivory); font: 600 0.95rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; text-decoration: none; transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease; } .ds-button-secondary:hover { background: var(--ink-note); } .ds-button-secondary:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 4px; } .ds-button-secondary:active { border-color: var(--gold-light); }"
+    },
+    {
+      "name": "Editorial Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Compact top-level link with a gold active underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigation principale\"><a href=\"#\" aria-current=\"page\">Accueil</a><a href=\"#\">À propos</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 1.5rem; } .ds-nav a { position: relative; display: inline-flex; min-height: 3rem; align-items: center; color: var(--ivory-muted); font: 400 0.92rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; text-decoration: none; } .ds-nav a::after { position: absolute; right: 0; bottom: 0.45rem; left: 0; height: 1px; background: var(--gold); content: \"\"; transform: scaleX(0); transform-origin: left; transition: transform 220ms ease; } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { color: var(--ivory); } .ds-nav a:hover::after, .ds-nav a[aria-current=\"page\"]::after { transform: scaleX(1); } .ds-nav a:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 4px; }"
+    },
+    {
+      "name": "Numbered Track Link",
+      "kind": "custom",
+      "refersTo": "track-link",
+      "description": "Editorial index row that links a numbered track to its page.",
+      "html": "<a class=\"ds-track\" href=\"#\"><span class=\"ds-track__number\">01</span><span class=\"ds-track__title\">À propos</span><span class=\"ds-track__mark\" aria-hidden=\"true\"></span></a>",
+      "css": ".ds-track { display: grid; min-height: 7.25rem; padding: 1.4rem 0.2rem; grid-template-columns: 4.5rem minmax(10rem, 0.75fr) auto; align-items: center; gap: 1.5rem; border-bottom: 1px solid var(--line); color: var(--ivory); text-decoration: none; transition: padding 220ms ease, color 180ms ease; } .ds-track__number, .ds-track__title { font-family: \"Bodoni Moda\", Georgia, serif; } .ds-track__number { color: var(--gold-light); font-size: 1.45rem; } .ds-track__title { font-size: 1.8rem; } .ds-track__mark { width: 2.1rem; height: 1px; background: var(--gold); transition: width 220ms ease; } .ds-track:hover, .ds-track:focus-visible { padding-inline: 0.8rem; color: var(--gold-light); } .ds-track:hover .ds-track__mark, .ds-track:focus-visible .ds-track__mark { width: 3.4rem; } .ds-track:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 4px; }"
+    },
+    {
+      "name": "Contact Field",
+      "kind": "input",
+      "refersTo": "form-field",
+      "description": "Clearly labeled input with an ink surface and gold focus state.",
+      "html": "<label class=\"ds-field\"><span>Adresse e-mail</span><input type=\"email\" placeholder=\"nom@exemple.fr\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.45rem; color: var(--ivory); font: 600 0.95rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; } .ds-field input { width: 100%; min-height: 3.25rem; padding: 0.8rem 0.9rem; border: 1px solid rgba(240, 236, 226, 0.4); border-radius: 2px; background: var(--ink-note); color: var(--ivory); font: 400 1rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; } .ds-field input::placeholder { color: #c3beaf; opacity: 1; } .ds-field input:focus { border-color: var(--gold-light); outline: 3px solid var(--gold-light); outline-offset: 4px; }"
+    },
+    {
+      "name": "Cover Placeholder",
+      "kind": "custom",
+      "refersTo": "cover-art",
+      "description": "Framed portrait placeholder, clearly marked until the real photo is provided.",
+      "html": "<figure class=\"ds-cover\"><div class=\"ds-cover__frame\"><span>Portrait à ajouter</span></div><figcaption><span>Notes personnelles</span><span>Abomey-Calavi</span></figcaption></figure>",
+      "css": ".ds-cover { margin: 0; padding: 1.25rem; border: 1px solid var(--line-gold); background: var(--ink-soft); color: var(--ivory); } .ds-cover__frame { display: grid; min-height: 24rem; place-items: center; border: 1px solid var(--line); color: var(--ivory-muted); font: 600 0.72rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; } .ds-cover figcaption { display: flex; padding-top: 1rem; justify-content: space-between; gap: 1rem; color: var(--gold-light); font: 400 0.75rem \"Aptos\", \"Segoe UI\", Arial, sans-serif; letter-spacing: 0.06em; text-transform: uppercase; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Notes de pochette",
+    "overview": "Le portfolio se lit comme les notes glissées dans une pochette de disque : une histoire professionnelle continue, construite à partir de faits vérifiés. Le noir mat et les surfaces bleu encre portent une typographie ivoire, ponctuée de filets dorés. Bodoni Moda donne aux titres une présence éditoriale, tandis qu’une sans-serif sobre préserve la lisibilité des informations et des actions.\n\nLes liens numérotés forment un index de pistes plutôt qu’une grille de cartes interchangeable. Le dessin de réseau évoque l’univers des objets connectés sans prétendre représenter un projet réalisé. Les visuels et informations personnelles manquants restent explicitement à compléter.",
+    "keyCharacteristics": [
+      "Atmosphère éditoriale, sombre et mesurée.",
+      "Filets et accents dorés utilisés avec retenue.",
+      "Parcours continu, numéroté et lisible au clavier comme au toucher.",
+      "Aucun projet, visuel de réalisation ou fait biographique inventé."
+    ],
+    "rules": [],
+    "dos": [
+      "Do preserve the midnight, ink, ivory, and restrained-gold palette.",
+      "Do use Bodoni Moda for editorial titles and the sans-serif stack for reading and controls.",
+      "Do keep links, focus, active states, and keyboard navigation visibly identifiable.",
+      "Do label missing portfolio details as “À compléter”."
+    ],
+    "donts": [
+      "Don't invent projects, qualifications, experience, contacts, or portrait photography.",
+      "Don't turn the track index into a generic, nested-card grid.",
+      "Don't add shadows, rounded-pill controls, or decorative album artwork that conflicts with the implemented direction."
+    ]
+  }
+}
